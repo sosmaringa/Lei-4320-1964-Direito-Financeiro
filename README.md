@@ -2,6 +2,8 @@
 
 Lei nº 4.320, de 17 de março de 1964 (Estatui Normas Gerais de Direito Financeiro para elaboração e controle dos orçamentos e balanços da União, dos Estados, dos Municípios e do Distrito Federal) — texto compilado, em áudio, em português, lida do início ao fim.
 
+Áudio produzido em 12 de dezembro de 2026.
+
 **Ouça online:** https://sosmaringa.github.io/Lei-4320-1964-Direito-Financeiro/
 
 ## O áudio
